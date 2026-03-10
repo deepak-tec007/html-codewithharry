@@ -1,0 +1,8 @@
+/* This CSS file is used for styling the application
+css file is used to add background colors, fonts, and layout to the application */
+body {
+    background-color: #b41010;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
